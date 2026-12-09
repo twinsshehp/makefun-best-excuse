@@ -8,8 +8,8 @@ at most 140 characters, to /output/entry.txt.
 import os
 
 LINE = (
-    "My calendar app achieved sentience, read the project brief, and "
-    "filed for emotional distress on my behalf."
+    "My laptop updated itself at 99 percent, restarted into a "
+    "meditation app, and achieved inner peace instead of the deadline."
 )
 
 
